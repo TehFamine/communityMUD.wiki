@@ -6,7 +6,7 @@ This is the root page for all documentation relating to the game.
 
 ## General Information
 
-We are using the Evennia MUD/MU* Creation System (v4.5.0 - rev 7f6e0a9) with Python 3.12.3, Twisted 23.10.0, and Django 4.2.20.
+We are using the Evennia MUD/MU* Creation System (v4.5.0 - rev 7f6e0a9) with Python 3.12.3, Twisted 23.10.0, and Django 4.2.20. Evennia is an open-source Python-based framework, codebase and server for creating text-based multiplayer online games (aka MUD/MU* etc) using modern technologies and tools.
 
 ## References
 
