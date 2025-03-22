@@ -10,10 +10,10 @@ We are using the Evennia MUD/MU* Creation System (v4.5.0 - rev 7f6e0a9) with Pyt
 
 ## References
 
-* https://www.evennia.com/
-* https://github.com/evennia/evennia
-* https://www.evennia.com/docs/latest/index.html
-* https://discord.gg/AJJpcRUhtF
+* https://www.evennia.com/ (Site)
+* https://github.com/evennia/evennia (Source)
+* https://www.evennia.com/docs/latest/index.html (Documentation)
+* https://discord.gg/AJJpcRUhtF (Discord)
 
 ## Core
 
