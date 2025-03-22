@@ -50,5 +50,3 @@ Define how crafting will work
 ## Main Storyline
 
 ## Key Characters
-
-## Lore
