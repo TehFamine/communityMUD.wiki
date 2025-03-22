@@ -12,6 +12,16 @@ Ideas should be posted in a respective category, discussed, refined, then voted 
 
 ### Systems Design
 
+#### RPG System
+
+##### Character Sheet
+
+We should track the following attributes of a character: 
+
+* Level
+* Experience
+* What else?????
+
 ## Writing
 
 ### Storyline
