@@ -44,3 +44,11 @@ Define how quests will work.
 ### Crafting System
 
 Define how crafting will work
+
+# Writing
+
+## Main Storyline
+
+## Key Characters
+
+## Lore
