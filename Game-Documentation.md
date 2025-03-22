@@ -23,10 +23,24 @@ We are using the Evennia MUD/MU* Creation System (v4.5.0 - rev 7f6e0a9) with Pyt
 
 ### RPG System
 
+Define the RPG ruleset's we will use to drive everything.
+
 ### Combat System
+
+Define the combat system for NPC and PC.
 
 ### Progression System
 
+Define how players will progress in the game (e.g.: exp, levels, level-less, etc)
+
+### World System
+
+Define how the world will be laid out (e.g.: areas, regions, sectors, one big map)
+
 ### Quest System
 
+Define how quests will work.
+
 ### Crafting System
+
+Define how crafting will work
