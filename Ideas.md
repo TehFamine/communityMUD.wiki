@@ -22,6 +22,13 @@ We should track the following attributes of a character:
 * Experience
 * What else?????
 
+#### Character Creation
+
+Character creation will be a basic menu system that will allow you to choose options to customize your character. You will be presented with a basic flow after you create your account at the MOTD. That flow will follow the following direction:
+
+![image](https://github.com/user-attachments/assets/b8a983cc-d71e-41e3-b0b1-3ed53f27e597)
+
+
 ## Writing
 
 ### Storyline
