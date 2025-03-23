@@ -25,6 +25,10 @@ We are using the Evennia MUD/MU* Creation System (v4.5.0 - rev 7f6e0a9) with Pyt
 
 Define the RPG ruleset's we will use to drive everything.
 
+### Character Creation
+
+Define the character creation system.
+
 ### Combat System
 
 Define the combat system for NPC and PC.
