@@ -24,9 +24,16 @@ We should track the following attributes of a character:
 
 #### Character Creation
 
-Character creation will be a basic menu system that will allow you to choose options to customize your character. You will be presented with a basic flow after you create your account at the MOTD. That flow will follow the following direction:
+Character creation will be a basic menu system that will allow you to choose options to customize your character. You will be presented with a basic flow after you create your account at the MOTD. That flow will cover the following options for creation and flow:
 
 ![image](https://github.com/user-attachments/assets/b8a983cc-d71e-41e3-b0b1-3ed53f27e597)
+
+##### Additional Features
+
+* Once you fill out all options, you can go back into existing menus to edit selections
+* Emails will be stored in a encrypted value for data protection purposes
+* Selections from each menu is stored in temporary variables until confirmed, then it's written to character file
+* Variables will retain value during hotboots/copyovers
 
 
 ## Writing
